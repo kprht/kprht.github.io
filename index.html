@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kritika Purohit | Technical Product Manager & SDE Portfolio</title>
+    <meta name="description" content="Product-minded Software Development Engineer L2 & AI Specialist at Trellix. Rank 1 Topper @ IIT Dhanbad, double Gold Medalist @ NIT Nagaland.">
+    
+    <!-- Google Fonts: Lexend Exa & Lexend Deca -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600;700&family=Lexend+Exa:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+    <main class="mcp-main-body split-layout-container">
+        <!-- Left Side Pane (Sticky on Desktop) -->
+        <div class="left-pane">
+            <div class="left-pane-content">
+                <div class="user-basic-info-text-container">
+                    <h1 id="hero-name">Kritika Purohit</h1>
+                    <div class="user-headline" id="hero-headline">
+                        <!-- Loaded dynamically -->
+                    </div>
+                    <div class="user-basic-info-links-container">
+                        <a href="https://www.linkedin.com/in/kritika-prht" target="_blank" rel="noopener" class="btn-nl btn-linkedin">
+                            <span class="material-icons-round btn-icon">link</span>LinkedIn
+                        </a>
+                        <a href="#" class="btn-nl btn-email" id="email-btn">
+                            <span class="material-icons-round btn-icon">email</span>Send a mail
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Vertical Scroll Tracker / Bead indicator -->
+                <div class="scroll-tracker-container">
+                    <div class="scroll-tracker-line-wrapper">
+                        <div class="scroll-tracker-line">
+                            <div class="scroll-tracker-progress" id="tracker-progress"></div>
+                            <div class="scroll-tracker-bead" id="tracker-bead"></div>
+                        </div>
+                    </div>
+                    <ul class="scroll-tracker-steps">
+                        <li class="tracker-step active" data-target="#featured">
+                            <span class="step-dot"></span>
+                            <span class="step-label">Featured Highlights</span>
+                        </li>
+                        <li class="tracker-step" data-target="#projects">
+                            <span class="step-dot"></span>
+                            <span class="step-label">Projects &amp; Case Studies</span>
+                        </li>
+                        <li class="tracker-step" data-target="#honors">
+                            <span class="step-dot"></span>
+                            <span class="step-label">Honors &amp; Awards</span>
+                        </li>
+                        <li class="tracker-step" data-target="#experience">
+                            <span class="step-dot"></span>
+                            <span class="step-label">Work Experience</span>
+                        </li>
+                        <li class="tracker-step" data-target="#education">
+                            <span class="step-dot"></span>
+                            <span class="step-label">Education</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Theme Toggle Switcher -->
+                <div class="left-pane-footer">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                        <span class="material-icons-round theme-icon">light_mode</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side Pane (Scrolling Content) -->
+        <div class="right-pane">
+            <!-- Featured Highlights -->
+            <section id="featured" class="grad-project-detail-announcement-outer">
+                <h2 class="section-heading-nl" style="margin-top: 0;">Featured Highlights</h2>
+                
+                <div class="grad-project-detail-outer-container">
+                    <div class="grad-project-detail-inner-container">
+                        <!-- Slide Deck Embed / PDF Viewer Style Slide presentation -->
+                        <div class="slide-deck-viewer">
+                            <div class="slide-deck-slides" id="slide-container">
+                                <!-- Slides loaded dynamically -->
+                            </div>
+                            
+                            <!-- Slide Navigation controls -->
+                            <div class="slide-deck-controls">
+                                <button class="slide-control-btn prev-btn" id="slide-prev" aria-label="Previous Slide">
+                                    <span class="material-icons-round">chevron_left</span>
+                                </button>
+                                <span class="slide-deck-indicator" id="slide-indicator">1 / 5</span>
+                                <button class="slide-control-btn next-btn" id="slide-next" aria-label="Next Slide">
+                                    <span class="material-icons-round">chevron_right</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Divider -->
+            <div class="divider-outer">
+                <div class="divider"></div>
+            </div>
+
+            <!-- Case Studies / Projects Section (NextLeap Projects style) -->
+            <section id="projects" class="padding-top-24 padding-bottom-32">
+                <h2 class="section-heading-nl">Projects &amp; Case Studies</h2>
+                <div class="dynamic-width-grid-parent" id="projects-grid">
+                    <!-- Dynamic Projects loaded here -->
+                </div>
+            </section>
+
+            <!-- Divider -->
+            <div class="divider-outer">
+                <div class="divider"></div>
+            </div>
+
+            <!-- Honors & Awards Section (NextLeap Publications style) -->
+            <section id="honors" class="padding-top-24 padding-bottom-32">
+                <h2 class="section-heading-nl">Honors &amp; Awards</h2>
+                <div class="dynamic-width-grid-parent honors-grid" id="honors-grid">
+                    <!-- Dynamic Honors cards loaded here -->
+                </div>
+            </section>
+
+            <!-- Divider -->
+            <div class="divider-outer">
+                <div class="divider"></div>
+            </div>
+
+            <!-- Work Experience Section (NextLeap nested timeline layout) -->
+            <section id="experience" class="padding-top-24 padding-bottom-32">
+                <h2 class="section-heading-nl">Work Experience</h2>
+                <div class="user-experience-parent" id="experience-container">
+                    <!-- Dynamic nested roles timeline loaded here -->
+                </div>
+            </section>
+
+            <!-- Divider -->
+            <div class="divider-outer">
+                <div class="divider"></div>
+            </div>
+
+            <!-- Education Section (NextLeap style layout) -->
+            <section id="education" class="padding-top-24 padding-bottom-32">
+                <h2 class="section-heading-nl">Education</h2>
+                <div class="user-experience-parent" id="education-container">
+                    <!-- Dynamic education items loaded here -->
+                </div>
+            </section>
+
+
+
+            <!-- Footer -->
+            <footer>
+                <div class="footer-container">
+                    <p>&copy; 2026 Kritika Purohit. All rights reserved.</p>
+                    <p class="footer-meta">Built with Google Antigravity. Hosted on GitHub Pages.</p>
+                </div>
+            </footer>
+        </div>
+
+    <!-- Project Details Modal (Popup for full project readouts) -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-content" id="modal-content">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Atelier Full-Screen Reader Overlay -->
+    <div class="atelier-reader-overlay" id="atelier-reader" aria-hidden="true">
+        <!-- Pages container -->
+        <div class="atelier-reader-pages-container" id="reader-pages-container">
+            <canvas id="reader-pdf-canvas"></canvas>
+        </div>
+        
+        <!-- Floating controls -->
+        <div class="atelier-reader-controls" id="reader-controls">
+            <button class="reader-control-btn" id="reader-prev" aria-label="Previous Page">
+                <span class="material-icons-round">chevron_left</span>
+            </button>
+            <span class="reader-page-indicator" id="reader-page-indicator">Page 1 / 1</span>
+            <button class="reader-control-btn" id="reader-next" aria-label="Next Page">
+                <span class="material-icons-round">chevron_right</span>
+            </button>
+            <div class="reader-control-divider"></div>
+            <button class="reader-control-btn close-btn" id="reader-close" aria-label="Close Reader">
+                <span class="material-icons-round">close</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Data & Script files -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
